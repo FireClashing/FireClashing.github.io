@@ -60,11 +60,7 @@ const EXTRA_PROJECTS = [
 const SKILLS = [
   { name: "Scripting",                  level: 70 },
   { name: "Recon & OSINT",              level: 50 },
-  { name: "Privilege escalation",       level: 30 },
-  { name: "Active Directory attacks",   level: 10 },
-  { name: "Reverse Eng.",               level: 60 },
-  { name: "Post-exploitation",          level: 35 },
-  { name: "Evasion & payload basics",   level: 30 },
+  { name: "Reverse Eng.",               level: 40 },
   { name: "Web pentesting",             level: 70 }
 ];
 
@@ -113,6 +109,7 @@ const ACHIEVEMENTS = [
     // rank: "#?",  note: "Final position, points, number of teams",
     media: [
       { file: "certificates/slay_ctf.jpg", label: "Certificate" },
+      { file: "certificates/Slay-Position.jpeg",label: "Position"},
       // { file: "certificates/slay-scoreboard.png", label: "Final scoreboard" },
     ]
   },
